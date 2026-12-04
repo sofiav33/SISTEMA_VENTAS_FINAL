@@ -1,0 +1,108 @@
+/* =========================================================
+   Ajustes propios del Sistema de Ventas
+   (complementan al template BRACKET, no lo reemplazan)
+   ========================================================= */
+
+/* Avatar con la inicial del usuario en la barra superior */
+.avatar-ini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #17A2B8;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Botón "ver contraseña" dentro de los campos de clave */
+.input-clave { position: relative; }
+.input-clave .form-control { padding-right: 40px; }
+.input-clave .btn-ver-clave {
+  position: absolute;
+  top: 0; right: 0;
+  height: 100%;
+  width: 40px;
+  border: 0;
+  background: transparent;
+  color: #868ba1;
+  cursor: pointer;
+}
+.input-clave .btn-ver-clave:hover { color: #17A2B8; }
+
+/* Login */
+.login-fondo {
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom right, rgba(30, 40, 60, .92), rgba(23, 162, 184, .85));
+}
+.login-icono { font-size: 48px; line-height: 1; }
+
+/* Tarjetas del Dashboard */
+.card-indicador { transition: transform .2s; }
+.card-indicador:hover { transform: translateY(-3px); }
+
+/* Resumen de productos (gráfico de dona) */
+.dona-wrapper { position: relative; width: 160px; height: 160px; }
+.dona-centro {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center; line-height: 1.1;
+}
+.leyenda-color { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; }
+
+/* Tablas */
+table.dataTable tbody td { vertical-align: middle; }
+.dataTables_wrapper .dataTables_length { margin-bottom: 10px; }
+.flex-fill { flex: 1 1 auto; }
+
+/* =========================================================
+   PALETA DEL SISTEMA: AZUL PETRÓLEO / NARANJA
+   (colores sobre los mismos componentes de BRACKET)
+   ========================================================= */
+.br-sideleft { background-color: #0e2a33; }
+.br-menu-link:hover, .br-menu-link:focus { background-color: #0a2028; }
+.br-menu-link.show-sub { background-color: #081b21; }
+.br-menu-link.active { background-color: #F49917; }
+.br-menu-sub .nav-link:hover, .br-menu-sub .nav-link:focus,
+.br-menu-sub .nav-link.active { color: #F49917; }
+.br-menu-sub .nav-link:hover::before, .br-menu-sub .nav-link:focus::before,
+.br-menu-sub .nav-link.active::before { background-color: #F49917; }
+.sidebar-label.tx-info { color: #F49917 !important; }
+.br-logo { background-color: #0e2a33; border-right-color: #0e2a33; }
+.br-logo a { color: #fff; }
+.br-logo a span { color: #F49917; }
+.br-header { border-bottom: 3px solid #F49917; }
+
+.btn-primary, .btn-info { background-color: #0e6a7d; border-color: #0e6a7d; }
+.btn-primary:hover, .btn-info:hover,
+.btn-primary:focus, .btn-info:focus { background-color: #0a5160; border-color: #0a5160; }
+.btn-outline-info { color: #0e6a7d; border-color: #0e6a7d; }
+.btn-outline-info:hover { background-color: #0e6a7d; border-color: #0e6a7d; color: #fff; }
+.btn-oblong.btn-primary { background-color: #F49917; border-color: #F49917; }
+.btn-oblong.btn-primary:hover { background-color: #d9820a; border-color: #d9820a; }
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+  background: #0e6a7d !important; border-color: #0e6a7d !important; color: #fff !important;
+}
+.form-control:focus { border-color: #F49917; }
+.avatar-ini { background-color: #F49917; }
+.tx-info { color: #0e6a7d !important; }
+.input-clave .btn-ver-clave:hover { color: #F49917; }
+
+.login-fondo { background-image: linear-gradient(to bottom, #0e2a33 0%, #0e6a7d 100%); }
+.login-wrapper { border-bottom: 4px solid #F49917; }
+.login-icono { color: #F49917 !important; }
+
+/* Tarjetas blancas con ícono de color (widget de BRACKET) */
+.card-ind { border-left: 4px solid transparent; }
+.card-ind .icono-ind {
+  width: 60px; height: 60px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 28px;
+}
+.card-ind.activos  { border-left-color: #23BF08; }
+.card-ind.inactivos{ border-left-color: #DC3545; }
+.card-ind.total    { border-left-color: #0e6a7d; }
+.card-ind.total .icono-ind { background-color: #0e6a7d; }
+
+/* Tablas con desplazamiento horizontal en pantallas chicas (celular) */
+.table-wrapper { overflow-x: auto; }
